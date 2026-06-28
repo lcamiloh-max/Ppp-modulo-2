@@ -1,0 +1,4 @@
+¿Qué hace esta ruta?
+Es como una bandeja de entrada. Cuando alguien manda un mensaje a través del celular o computador, la ruta lo recibe y devuelve un papel que dice "listo, recibí tu mensaje".
+¿Para qué sirve en una aplicación comunitaria?
+Sirve para que la gente reporte problemas del barrio. Por ejemplo: si hay un hueco en la calle o se dañó una luz, alguien escribe un mensaje, lo manda, y el sistema confirma que lo recibió. Así los administradores ven todos los reportes y pueden arreglar lo que está mal.

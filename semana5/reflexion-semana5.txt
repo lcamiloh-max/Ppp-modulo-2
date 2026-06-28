@@ -1,0 +1,8 @@
+Las APIs son como puentes invisibles que permiten que diferentes aplicaciones o sistemas se comuniquen entre sí, y eso tiene un valor enorme cuando se trata de comunidades que necesitan compartir información en tiempo real.
+Imagina una comunidad que quiere reportar cortes de agua, fallas eléctricas o situaciones de riesgo: con una API bien diseñada, cualquier persona desde su celular podría enviar ese reporte y que aparezca al instante en un mapa compartido que todos puedan ver.
+Esto organiza la información porque establece un formato común: ya no hay mensajes dispersos en grupos de WhatsApp o redes sociales, sino datos estructurados que se pueden consultar, filtrar y analizar fácilmente.
+Las APIs también permiten que distintas herramientas trabajen juntas sin necesidad de que sean de la misma empresa o estén en la misma plataforma, lo que le da flexibilidad a la comunidad para usar los recursos tecnológicos que ya tiene.
+Además, cuando una API es abierta, otras personas o grupos pueden construir nuevas aplicaciones encima de esa misma información, multiplicando el impacto de los datos sin que nadie tenga que empezar desde cero.
+También facilitan el manejo de alertas, porque se puede programar que ciertos reportes activen notificaciones automáticas a líderes comunitarios, entidades públicas o medios de comunicación sin intervención manual.
+En comunidades vulnerables o con recursos limitados, una API puede ser la diferencia entre una respuesta rápida ante una emergencia y una cadena de mensajes caótica que nadie logra procesar a tiempo.
+En definitiva, las APIs no son solo una herramienta técnica: son una forma de darle estructura y poder real a la voz colectiva de una comunidad en el mundo digital.
