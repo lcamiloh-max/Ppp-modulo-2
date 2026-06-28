@@ -1,0 +1,13 @@
+Cuando las comunidades construyen sus propias herramientas con tecnologías abiertas como Node.js, dejan de depender de grandes corporaciones que controlan qué datos recopilar, cómo procesarlos y quién se beneficia de ellos.
+
+Esto significa que un grupo de vecinos, una organización social o un colectivo pueden crear soluciones tecnológicas pensadas
+específicamente para sus necesidades, sin intermediarios que decidan por ellos o impongan restricciones que no funcionan en su contexto local.
+
+Usar tecnologías abiertas también permite que más personas aprendan cómo funcionan realmente esas herramientas, 
+lo que democratiza el conocimiento y reduce la brecha entre quienes crean tecnología y quienes solo la consumen pasivamente.
+
+Además, cuando el código es abierto, la comunidad puede verificar que la herramienta respeta su privacidad y no hace cosas ocultas,
+generando confianza y transparencia en lugar de depender de promesas de empresas que solo rinden cuentas a accionistas.
+
+Por último, construir tecnología propia fortalece la capacidad ciudadana de participar activamente en la era digital, 
+transformando a las personas de simples usuarios en creadores y dueños de sus propias soluciones, lo que es fundamental para una democracia que sea verdaderamente digital.
